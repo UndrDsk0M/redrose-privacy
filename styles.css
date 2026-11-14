@@ -1,0 +1,153 @@
+/* Product-specific styles are scoped so the exact page can also be previewed inline. */
+#redrose-privacy {
+  --rr-bg: #08080b; --rr-panel: #111114; --rr-white: #f5f5f5; --rr-muted: #a5a3ae;
+  --rr-line: rgba(255,255,255,.105); --rr-red: #ff2447; --rr-soft-red: #ff7488;
+  position: relative; isolation: isolate; overflow: clip; color: var(--rr-white);
+  background: var(--rr-bg); font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased;
+}
+html { scroll-behavior: smooth; background: #08080b; }
+body { margin: 0; }
+#redrose-privacy *, #redrose-privacy *::before, #redrose-privacy *::after { box-sizing: border-box; }
+#redrose-privacy a { color: inherit; text-decoration: none; }
+#redrose-privacy a:focus-visible, #redrose-privacy button:focus-visible { outline: 2px solid var(--rr-soft-red); outline-offset: 6px; border-radius: 4px; }
+#redrose-privacy .skip-link { position: absolute; top: -100px; left: 20px; z-index: 9; background: var(--rr-white); color: var(--rr-bg); padding: 8px 16px; }
+#redrose-privacy .skip-link:focus { top: 12px; }
+#redrose-privacy img { display: block; max-width: 100%; height: auto; }
+#redrose-privacy h1, #redrose-privacy h2, #redrose-privacy h3, #redrose-privacy p { margin: 0; }
+#redrose-privacy .page-shell { width: min(1160px, calc(100% - 96px)); margin: 0 auto; position: relative; }
+#redrose-privacy .ambient { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: -1; }
+#redrose-privacy .glow { position: absolute; border-radius: 50%; filter: blur(100px); }
+#redrose-privacy .glow-one { width: 660px; height: 550px; top: -140px; right: -170px; background: rgba(167,0,33,.24); animation: rr-red-pulse 6s ease-in-out infinite; will-change: transform, opacity; }
+@keyframes rr-red-pulse {
+  0%, 100% { transform: scale(.94); opacity: .65; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+#redrose-privacy .glow-two { width: 700px; height: 800px; top: 1250px; left: -520px; background: rgba(134,7,36,.14); }
+#redrose-privacy .blurred-mark { position: absolute; width: 700px; top: -70px; right: -90px; opacity: .2; filter: blur(65px); mix-blend-mode: screen; transform: rotate(-14deg); }
+#redrose-privacy .site-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 0; border-bottom: 1px solid var(--rr-line); }
+#redrose-privacy .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 650; font-size: 20px; letter-spacing: -.7px; line-height: 1.1; }
+#redrose-privacy .brand img { width: 42px; height: 42px; border-radius: 12px; }
+#redrose-privacy .brand-sub { display: block; color: #a6a2ad; font-size: 8px; letter-spacing: 3px; line-height: 1.7; margin-top: 4px; }
+#redrose-privacy .header-nav { display: flex; align-items: center; gap: 32px; color: #c1bdc6; font-size: 12px; }
+#redrose-privacy .header-nav a { padding: 8px 0; transition: color .15s; }
+#redrose-privacy .header-nav a:hover { color: var(--rr-white); }
+#redrose-privacy .header-nav a:last-child { color: var(--rr-white); }
+#redrose-privacy .header-nav a span { margin-left: 7px; color: var(--rr-soft-red); }
+#redrose-privacy .hero { display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; gap: 50px; padding: 88px 0 72px; }
+#redrose-privacy .eyebrow { display: flex; align-items: center; gap: 9px; font-size: 9px; line-height: 1.5; font-weight: 600; letter-spacing: 1.8px; color: #beb7c0; }
+#redrose-privacy .status-dot, #redrose-privacy .small-dot { display: inline-block; background: var(--rr-red); width: 5px; height: 5px; border-radius: 50%; flex: 0 0 auto; }
+#redrose-privacy .eyebrow-rule { width: 24px; height: 1px; background: rgba(255,255,255,.25); margin: 0 3px; }
+#redrose-privacy h1 { font-size: clamp(48px, 6.5vw, 82px); line-height: 1.04; font-weight: 600; letter-spacing: -.065em; margin: 24px 0; }
+#redrose-privacy h1 > span { color: var(--rr-red); }
+#redrose-privacy .hero-lede { color: #b9b4c0; font-size: 15px; max-width: 450px; line-height: 1.8; }
+#redrose-privacy .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 32px; }
+#redrose-privacy .primary-action { background: #f2edef; color: #190b10; border-radius: 9px; padding: 12px 18px; font-size: 12px; font-weight: 650; display: flex; align-items: center; gap: 24px; min-height: 46px; box-shadow: 0 4px 25px rgba(228,35,73,.09); }
+#redrose-privacy .primary-action:hover { background: #fff; }
+#redrose-privacy .text-action { color: #c5bfca; font-size: 12px; padding: 10px 0; }
+#redrose-privacy .text-action span { margin-left: 10px; color: var(--rr-soft-red); }
+#redrose-privacy .edition-note { font-size: 10px; color: #aaa3b0; margin-top: 25px; line-height: 1.8; }
+#redrose-privacy code { font-family: "SFMono-Regular", Consolas, monospace; font-size: .85em; overflow-wrap: anywhere; }
+#redrose-privacy .edition-note > span { margin: 0 4px; }
+#redrose-privacy .brand-art { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+#redrose-privacy .brand-art > img { width: min(100%,350px); mix-blend-mode: screen; position: relative; transform: rotate(-8deg); }
+#redrose-privacy .art-halo { position: absolute; width: 75%; height: 75%; top: 10%; background: #ad102c; filter: blur(80px); border-radius: 50%; opacity: .16; }
+#redrose-privacy .art-caption { color: #aaa0ab; font: 8px/1.5 "SFMono-Regular", Consolas, monospace; letter-spacing: 2.3px; margin-top: 14px; }
+#redrose-privacy .principles { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 35px; padding: 30px 0 35px; border-top: 1px solid var(--rr-line); border-bottom: 1px solid var(--rr-line); }
+#redrose-privacy .principle-number { font: 10px/1.5 "SFMono-Regular", Consolas, monospace; color: var(--rr-soft-red); }
+#redrose-privacy .principles h2 { font-size: 15px; line-height: 1.5; font-weight: 550; letter-spacing: -.2px; margin-top: 9px; }
+#redrose-privacy .principles p { color: var(--rr-muted); font-size: 12px; line-height: 1.7; max-width: 270px; margin-top: 5px; }
+#redrose-privacy .policy-layout { display: grid; grid-template-columns: 245px minmax(0,1fr); gap: 76px; padding: 74px 0 65px; align-items: start; scroll-margin-top: 30px; }
+#redrose-privacy .policy-sidebar { position: sticky; top: 30px; }
+#redrose-privacy .sidebar-label { color: #9e96a4; font: 9px/1.5 "SFMono-Regular", Consolas, monospace; letter-spacing: 2px; margin-bottom: 19px; }
+#redrose-privacy .policy-sidebar nav a { display: flex; gap: 13px; align-items: center; color: #b1a9b7; font-size: 11px; min-height: 39px; padding-left: 13px; border-left: 1px solid var(--rr-line); }
+#redrose-privacy .policy-sidebar nav a > span { color: #7d7383; font-size: 9px; font-family: "SFMono-Regular", Consolas, monospace; }
+#redrose-privacy .policy-sidebar nav a[aria-current], #redrose-privacy .policy-sidebar nav a:hover { color: var(--rr-white); border-left-color: var(--rr-red); }
+#redrose-privacy .policy-sidebar nav a[aria-current] > span { color: var(--rr-soft-red); }
+#redrose-privacy .sidebar-footer { display: flex; gap: 8px; align-items: center; color: #a49aa9; font-size: 9px; margin-top: 32px; }
+#redrose-privacy .small-dot { width: 3px; height: 3px; }
+#redrose-privacy .policy-section { padding-bottom: 44px; margin-bottom: 44px; border-bottom: 1px solid var(--rr-line); scroll-margin-top: 32px; }
+#redrose-privacy .section-kicker { color: var(--rr-soft-red); font-size: 9px; font-weight: 600; letter-spacing: 1.7px; margin-bottom: 15px; }
+#redrose-privacy .policy-section > h2 { font-size: clamp(27px,3vw,35px); letter-spacing: -1.4px; line-height: 1.2; font-weight: 550; margin-bottom: 22px; }
+#redrose-privacy .policy-section p, #redrose-privacy .policy-section li { color: #bcb5c3; font-size: 13px; line-height: 1.95; }
+#redrose-privacy .policy-section p + p { margin-top: 16px; }
+#redrose-privacy .policy-section p > strong, #redrose-privacy .policy-section li > strong { color: #e5dfe9; font-weight: 550; }
+#redrose-privacy .policy-section p a { color: #ff9eaf; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255,158,175,.35); }
+#redrose-privacy .policy-section p a:hover { text-decoration-color: currentColor; }
+#redrose-privacy .policy-section h3 { color: #e9e2ec; font-size: 15px; line-height: 1.5; font-weight: 550; margin-top: 26px; margin-bottom: 10px; }
+#redrose-privacy .policy-note { display: flex; align-items: flex-start; gap: 15px; margin-top: 22px; padding: 18px 20px; border: 1px solid rgba(255,73,110,.14); background: linear-gradient(110deg,rgba(111,24,46,.16),rgba(28,15,23,.36)); border-radius: 11px; backdrop-filter: blur(16px); }
+#redrose-privacy .policy-note p { font-size: 12px; line-height: 1.85; }
+#redrose-privacy .note-mark { color: var(--rr-soft-red); font-size: 20px; line-height: 1.3; }
+#redrose-privacy .data-list { margin-top: 28px; }
+#redrose-privacy .data-item { padding: 21px 0; border-top: 1px solid var(--rr-line); }
+#redrose-privacy .data-item h3 { margin: 0 0 9px; }
+#redrose-privacy .data-item p { font-size: 12px; }
+#redrose-privacy .data-location { display: inline-block; color: #c49ca7; font: 8px/1.8 "SFMono-Regular", Consolas, monospace; letter-spacing: 1.1px; margin-top: 13px; }
+#redrose-privacy ul { margin: 22px 0; padding-left: 19px; }
+#redrose-privacy li + li { margin-top: 14px; }
+#redrose-privacy .contact-section { border-bottom: 0; margin-bottom: 0; }
+#redrose-privacy .contact-link { display: inline-block; font-size: 22px; color: #ff8fa2; letter-spacing: -.5px; margin: 15px 0; overflow-wrap: anywhere; }
+#redrose-privacy .contact-link[hidden] { display: none; }
+#redrose-privacy .contact-pending { margin-top: 15px; color: #ff9eaf !important; }
+#redrose-privacy .contact-detail { font-size: 11px !important; }
+#redrose-privacy .site-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; padding: 26px 0 33px; border-top: 1px solid var(--rr-line); font-size: 10px; color: #a99eaf; }
+#redrose-privacy .footer-brand { font-size: 16px; font-weight: 600; color: #eee8f2; letter-spacing: -.5px; }
+#redrose-privacy .footer-brand span { color: #a99eaf; font-weight: 400; font-size: 11px; margin-left: 4px; }
+#redrose-privacy .site-footer > a:last-child { color: #ded4e4; }
+#redrose-privacy .site-footer > a:last-child span { color: var(--rr-soft-red); margin-left: 9px; }
+@media (min-width: 1450px) { #redrose-privacy .hero { padding-top: 100px; padding-bottom: 90px; } }
+@media (max-width: 900px) {
+  #redrose-privacy .page-shell { width: calc(100% - 56px); }
+  #redrose-privacy .hero { gap: 14px; grid-template-columns: 1.5fr 1fr; padding: 65px 0 55px; }
+  #redrose-privacy .eyebrow { font-size: 8px; letter-spacing: 1.2px; flex-wrap: wrap; }
+  #redrose-privacy .hero-lede { font-size: 14px; }
+  #redrose-privacy .policy-layout { grid-template-columns: 190px minmax(0,1fr); gap: 35px; padding-top: 55px; }
+  #redrose-privacy .art-caption { font-size: 7px; letter-spacing: 1.2px; }
+  #redrose-privacy .principles { gap: 24px; }
+}
+@media (max-width: 620px) {
+  #redrose-privacy .page-shell { width: calc(100% - 40px); }
+  #redrose-privacy .site-header { padding: 22px 0; gap: 12px; }
+  #redrose-privacy .brand { font-size: 18px; }
+  #redrose-privacy .brand img { width: 36px; height: 36px; }
+  #redrose-privacy .header-nav { gap: 16px; font-size: 11px; }
+  #redrose-privacy .header-nav a:nth-child(2) { display: none; }
+  #redrose-privacy .hero { grid-template-columns: 1fr; gap: 0; padding: 52px 0 35px; }
+  #redrose-privacy h1 { font-size: clamp(46px,13vw,64px); }
+  #redrose-privacy .hero-lede { font-size: 14px; max-width: 460px; }
+  #redrose-privacy .brand-art { display: none; }
+  #redrose-privacy .blurred-mark { width: 500px; right: -300px; top: 20px; opacity: .24; filter: blur(60px); }
+  #redrose-privacy .glow-one { width: 450px; height: 450px; right: -300px; }
+  #redrose-privacy .hero-actions { gap: 20px; margin-top: 27px; }
+  #redrose-privacy .edition-note { font-size: 9px; }
+  #redrose-privacy .principles { grid-template-columns: 1fr; gap: 20px; padding: 25px 0; }
+  #redrose-privacy .principles > div { display: grid; grid-template-columns: 28px 1fr; align-items: baseline; }
+  #redrose-privacy .principle-number { grid-row: span 2; }
+  #redrose-privacy .principles h2 { margin-top: 0; font-size: 14px; }
+  #redrose-privacy .principles p { max-width: none; margin-top: 2px; }
+  #redrose-privacy .policy-layout { grid-template-columns: 1fr; gap: 36px; padding-top: 36px; }
+  #redrose-privacy .policy-sidebar { position: static; }
+  #redrose-privacy .policy-sidebar nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; }
+  #redrose-privacy .sidebar-label { grid-column: 1 / -1; margin-bottom: 13px; }
+  #redrose-privacy .policy-sidebar nav a { font-size: 10px; min-height: 38px; gap: 8px; padding-left: 10px; }
+  #redrose-privacy .sidebar-footer { display: none; }
+  #redrose-privacy .policy-section { padding-bottom: 30px; margin-bottom: 30px; scroll-margin-top: 18px; }
+  #redrose-privacy .policy-section > h2 { font-size: 29px; }
+  #redrose-privacy .policy-section p, #redrose-privacy .policy-section li { font-size: 13px; }
+  #redrose-privacy .data-item p { font-size: 12px; }
+  #redrose-privacy .contact-link { font-size: 19px; }
+  #redrose-privacy .site-footer { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+  #redrose-privacy .site-footer > p { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } #redrose-privacy * { transition: none !important; } #redrose-privacy .glow-one { animation: none; will-change: auto; } }
+@media (pointer: coarse) { #redrose-privacy .header-nav a, #redrose-privacy .text-action, #redrose-privacy .policy-sidebar nav a, #redrose-privacy .site-footer a { min-height: 44px; display: flex; align-items: center; } }
+@media print {
+  html, body, #redrose-privacy { background: white; color: black; }
+  #redrose-privacy .ambient, #redrose-privacy .brand-art, #redrose-privacy .hero-actions, #redrose-privacy .policy-sidebar, #redrose-privacy .principles, #redrose-privacy .header-nav { display: none; }
+  #redrose-privacy .page-shell { width: 100%; }
+  #redrose-privacy .hero { display: block; padding: 25px 0; }
+  #redrose-privacy h1 { font-size: 35px; }
+  #redrose-privacy .policy-layout { display: block; padding: 0; }
+  #redrose-privacy .policy-section { break-inside: avoid; }
+  #redrose-privacy .policy-section p, #redrose-privacy .policy-section li, #redrose-privacy .policy-section h2, #redrose-privacy .policy-section h3, #redrose-privacy h1 > span { color: black; }
+}

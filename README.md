@@ -43,3 +43,7 @@ Reference requirements and services:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 - https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
 - https://open-meteo.com/en/terms
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

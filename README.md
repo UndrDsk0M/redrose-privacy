@@ -4,7 +4,7 @@ A standalone, buildless website for GitHub Pages. The dark surfaces, red default
 
 ## Public contact details
 
-The public developer name is **UndrDsk0M** and the privacy/support email is **privacy@example.com**. Both are included in `contact.js` and directly in `index.html`, so the contact information also works without JavaScript. Keep those two files consistent if the public details change. The page uses the dedicated support address; no private contact address is included.
+The public developer name is **UndrDsk0M** and the privacy/support email is **privacy@example.com**. Both are included in `contact.js` and directly in `index.html`, so the contact information also works without JavaScript. Keep those two files consistent if the public details change. The page uses a placeholder support address; no private contact address is included.
 
 Review the text against the exact app version you release, your intended age audience, support-email practices, Android backups, and third-party service terms. This draft records current code behavior, including weather requests, local caches, notification suppression, lock-screen display, imported books, and disabled lyrics. It is not a certification of Play compliance and does not replace Play Console declarations or required in-app consent.
 
